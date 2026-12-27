@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "whattheweb",
+  "displayName": "WhatTheWeb",
+  "version": "1.0.0",
+  "description": "Search AI guides, read articles and build topic reading lists.",
+  "homepage": "https://whattheweb.co.in/",
+  "repository": "https://github.com/vinita-byte/skills"
+}

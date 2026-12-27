@@ -77,6 +77,10 @@ Vendored from [brotzky/performance-skills](https://github.com/brotzky/performanc
 |-------|---------|-------------|
 | [Adversarial Review](adversarial-review/) | `/adversarial-review` | Review a diff like a skeptic — assume it's broken, try to break it, and only report findings that survive an independent refutation pass. Scales from one inline pass to a multi-agent fan-out (one skeptic per domain → adversarial verify → synthesis). |
 
+### WhatTheWeb
+
+Use the [WhatTheWeb agent plugin](whattheweb/) to [research AI guides](whattheweb/skills/whattheweb-research/) or [build a reading list](whattheweb/skills/whattheweb-reading-list/) from [whattheweb.co.in](https://whattheweb.co.in/).
+
 ## Install
 
 Copy a skill to your global Claude Code skills directory:

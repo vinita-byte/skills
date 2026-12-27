@@ -1,0 +1,7 @@
+{
+  "$schema":"https://agent-plugins.org/schemas/1.1.0/mcp.schema.json",
+  "mcpServers":{
+    "whattheweb":{"type":"streamable-http","url":"https://whattheweb.co.in/wp-json/wtw/v1/mcp"},
+    "reading":{"type":"streamable-http","url":"https://whattheweb.co.in/reading-mcp"}
+  }
+}
